@@ -1,0 +1,48 @@
+{
+  "n_samples": 11168,
+  "n_features": 27,
+  "feature_columns": [
+    "angle_raw_min",
+    "angle_raw_span",
+    "angle_mean",
+    "angle_std",
+    "angle_high_fraction",
+    "angle_low_fraction",
+    "angle_temporal_diff",
+    "angle_spatial_diff",
+    "angle_bin_centroid",
+    "doppler_raw_min",
+    "doppler_raw_span",
+    "doppler_mean",
+    "doppler_std",
+    "doppler_high_fraction",
+    "doppler_low_fraction",
+    "doppler_temporal_diff",
+    "doppler_spatial_diff",
+    "doppler_bin_centroid",
+    "range_raw_min",
+    "range_raw_span",
+    "range_mean",
+    "range_std",
+    "range_high_fraction",
+    "range_low_fraction",
+    "range_temporal_diff",
+    "range_spatial_diff",
+    "range_bin_centroid"
+  ],
+  "label_mapping": {
+    "non_fall": 0,
+    "fall": 1
+  },
+  "splits": {
+    "train": 7656,
+    "test": 2307,
+    "val": 1205
+  },
+  "class_counts": {
+    "non_fall": 9326,
+    "fall": 1842
+  },
+  "source_data_root": "/Volumes/data/fall down/radar_data/fall_nonfall_binary_10fps",
+  "feature_recipe": "Per modality (angle, doppler, range): raw_min, raw_span, mean, std, high_fraction, low_fraction, temporal_diff, spatial_diff, bin_centroid on min-max normalized map (same as hm_aug/audit_domain_gap.py)."
+}
