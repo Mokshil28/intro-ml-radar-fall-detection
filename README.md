@@ -1,6 +1,7 @@
 # Radar Fall Detection with Classical ML + Autoencoder
 
 **Author:** Mokshil Shah
+**GitHub:** https://github.com/Mokshil28/intro-ml-radar-fall-detection
 
 
 

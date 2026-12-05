@@ -6,7 +6,7 @@ University of North Carolina at Charlotte
 
 *Intro to Machine Learning — Final Course Project*
 
-**Source code:** https://github.com/Mokshil28/radar-fall-ml-course-project
+**Source code:** https://github.com/Mokshil28/intro-ml-radar-fall-detection
 
 ---
 
