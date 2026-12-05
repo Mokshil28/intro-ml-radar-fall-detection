@@ -3,7 +3,8 @@
 **Author:** Mokshil Shah  
 **Course:** Introduction to Machine Learning — Final Course Project | Fall 2026  
 **GitHub:** https://github.com/Mokshil28/intro-ml-radar-fall-detection  
-**Submitted report:** [`report/Radar_Fall_Detection_Final_Report.pdf`](report/Radar_Fall_Detection_Final_Report.pdf)
+**Submitted report:** [`report/Radar_Fall_Detection_Final_Report.pdf`](report/Radar_Fall_Detection_Final_Report.pdf)  
+**Full radar window dataset (Google Drive):** https://drive.google.com/drive/folders/1IlxskQoVABPyScMHNb15S48vUEv_SL1z?usp=drive_link
 
 ## Project summary
 
@@ -17,8 +18,9 @@ Pipeline:
 
 Best result in the report: **logistic regression + statistical features** (99.78% test accuracy, 98.87% fall F1) on **simulated** data only.
 
-## Shared data (not the 16 GB raw heatmaps)
+## Data
 
+### In this GitHub repo
 | File | Contents |
 |------|----------|
 | `data/features.csv` | 11,168 windows × 27 statistical features + labels/splits |
@@ -26,7 +28,25 @@ Best result in the report: **logistic regression + statistical features** (99.78
 | `report/Radar_Fall_Detection_Final_Report.pdf` | Submitted project report |
 | `report/figures/` | Figures used in the report |
 
-Raw source (local only): `/Volumes/data/fall down/radar_data/fall_nonfall_binary_10fps/`
+These tables are enough to reproduce the autoencoder and classifier results.
+
+### Full window heatmaps (Google Drive)
+The original angle / Doppler / range `.npy` window pack is too large for GitHub (~16 GB on disk; compressed archive ~2.1 GB).
+
+**Download folder:** https://drive.google.com/drive/folders/1IlxskQoVABPyScMHNb15S48vUEv_SL1z?usp=drive_link
+
+Archive name: `fall_nonfall_binary_10fps_windows.tar.zst`
+
+Extract:
+```bash
+brew install zstd
+zstd -d -c fall_nonfall_binary_10fps_windows.tar.zst | tar -xf -
+```
+
+Then rebuild features if needed:
+```bash
+python src/extract_features.py --data-root /path/to/fall_nonfall_binary_10fps
+```
 
 ## Setup
 
@@ -41,8 +61,8 @@ pip install -r requirements.txt
 
 ```bash
 source .venv/bin/activate
-# Rebuild features only if you have the local 16 GB pack:
-# python src/extract_features.py
+# Optional: rebuild features from the Drive/local heatmap pack
+# python src/extract_features.py --data-root /path/to/fall_nonfall_binary_10fps
 python src/train_autoencoder.py --max-iter 800
 python src/train_models.py
 ```
