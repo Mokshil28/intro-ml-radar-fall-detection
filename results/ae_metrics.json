@@ -1,0 +1,9 @@
+{
+  "architecture": "27 -> 16 -> 8 -> 16 -> 27",
+  "n_features": 27,
+  "bottleneck": 8,
+  "train_recon_mse": 0.08623405714651855,
+  "val_recon_mse": 0.1078813193566006,
+  "n_iter": 525,
+  "latent_path": "/Volumes/data/final course project/data/ae_latents.csv"
+}
