@@ -1,0 +1,38 @@
+{
+  "logistic_regression": {
+    "accuracy": 0.882531426094495,
+    "balanced_accuracy": 0.8947631084321732,
+    "precision_fall": 0.445916114790287,
+    "recall_fall": 0.9099099099099099,
+    "f1_fall": 0.5985185185185186,
+    "confusion_matrix": [
+      [
+        1834,
+        251
+      ],
+      [
+        20,
+        202
+      ]
+    ],
+    "roc_auc": 0.9509473502279258
+  },
+  "knn": {
+    "accuracy": 0.9861291720849589,
+    "balanced_accuracy": 0.9601270335083285,
+    "precision_fall": 0.9279279279279279,
+    "recall_fall": 0.9279279279279279,
+    "f1_fall": 0.9279279279279279,
+    "confusion_matrix": [
+      [
+        2069,
+        16
+      ],
+      [
+        16,
+        206
+      ]
+    ],
+    "roc_auc": 0.9858459178603064
+  }
+}
