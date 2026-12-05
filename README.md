@@ -4,7 +4,7 @@
 **Course:** Introduction to Machine Learning — Final Course Project | Fall 2026  
 **University:** UNC Charlotte, College of Computing and Informatics  
 
-**Report:** [`report/Radar_Fall_Detection_Final_Report.pdf`](report/Radar_Fall_Detection_Final_Report.pdf)  
+**Report:** [`report/ITCS3156_Final_Report.pdf`](report/ITCS3156_Final_Report.pdf)  
 **Code:** https://github.com/Mokshil28/intro-ml-radar-fall-detection  
 **Full radar window dataset:** https://drive.google.com/drive/folders/1IlxskQoVABPyScMHNb15S48vUEv_SL1z?usp=drive_link
 
