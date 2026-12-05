@@ -44,5 +44,8 @@
     "fall": 1842
   },
   "source_data_root": "/Volumes/data/fall down/radar_data/fall_nonfall_binary_10fps",
-  "feature_recipe": "Per modality (angle, doppler, range): raw_min, raw_span, mean, std, high_fraction, low_fraction, temporal_diff, spatial_diff, bin_centroid on min-max normalized map (same as hm_aug/audit_domain_gap.py)."
+  "feature_recipe": "Per modality (angle, doppler, range): raw_min, raw_span, mean, std, high_fraction, low_fraction, temporal_diff, spatial_diff, bin_centroid on min-max normalized map (same as hm_aug/audit_domain_gap.py).",
+  "project_title": "Radar-Based Fall Detection Using Statistical Feature Extraction, Autoencoders, and Classical Machine Learning Algorithms",
+  "submitted_report": "report/Radar_Fall_Detection_Final_Report.pdf",
+  "github": "https://github.com/Mokshil28/intro-ml-radar-fall-detection"
 }
